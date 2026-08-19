@@ -1,0 +1,7 @@
+# @lookhc/dsh-history-json bundle patch：挂载插件行，新会话默认关闭。
+# 安装方式：dsh plugin add @lookhc/dsh-history-json（或 git/path 依赖）。
+- insert:
+    - id: history-json
+      name: '@lookhc/dsh-history-json'
+      config:
+        defaultEnabled: false

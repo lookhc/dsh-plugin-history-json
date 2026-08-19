@@ -1,0 +1,7 @@
+node_modules/
+lib/
+*.tsbuildinfo
+
+# 插件运行产物（本地会话历史，不提交）
+his_*/
+.dsh-history-log.json
