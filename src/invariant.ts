@@ -1,13 +1,13 @@
 /**
- * Package-owned invariant companion for `@deepseek-ai/dsh-history-json`.
- * @module @deepseek-ai/dsh-history-json/invariant
+ * Package-owned invariant companion for `@lookhc/dsh-history-json`.
+ * @module @lookhc/dsh-history-json/invariant
  */
 
 /* jscpd:ignore-start */
 import type { Context } from '@deepseek-ai/cordis'
 import type { InvariantInstaller } from '@deepseek-ai/dsh-invariants'
 
-const PACKAGE_NAME = '@deepseek-ai/dsh-history-json'
+const PACKAGE_NAME = '@lookhc/dsh-history-json'
 
 /** Cordis companion plugin name. */
 export const name = 'history-json-invariant'

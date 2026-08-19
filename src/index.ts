@@ -10,7 +10,7 @@
  * session, and the enabled state is persisted per working directory in
  * `<cwd>/.dsh-history-log.json` so it survives restarts.
  *
- * @module @deepseek-ai/dsh-history-json
+ * @module @lookhc/dsh-history-json
  */
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'

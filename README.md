@@ -6,13 +6,15 @@ Opt-in, per-session DeepSeek request/response JSON history logger. Every model c
 
 ## Install
 
-This package is a `dsh.bundle`, installed with `dsh plugin add` (auto-mounted, new sessions off by default):
+This package is a `dsh.bundle`, installed with `dsh plugin add`. It is **not published to npm**, so install from git or a local path:
+
+> **Note for git installs:** pnpm ≥ 10 blocks `prepare` build scripts by default, so `dsh plugin add git+...` can stall on the build step until you allow the package's build under `allowBuilds` in the profile's `pnpm-workspace.yaml` (the exact key pnpm prints when it blocks).
 
 ```sh
-dsh plugin add @lookhc/dsh-history-json
-# or from git / a local path
+# from git (create a `dsh-plugin-history-json` repo under your account first, then)
 dsh plugin add git+https://github.com/lookhc/dsh-plugin-history-json.git
-dsh plugin add ./dsh_plugin_history_json
+# or from a local path
+dsh plugin add ./dsh-plugin-history-json
 ```
 
 Or mount it manually in `cordis.patch.yml`:

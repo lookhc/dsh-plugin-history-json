@@ -6,13 +6,15 @@
 
 ## 安装
 
-本插件是一个 `dsh.bundle` 包，通过 `dsh plugin add` 安装（自动挂载、新会话默认关闭）：
+本插件是一个 `dsh.bundle` 包，通过 `dsh plugin add` 安装。**尚未发布到 npm**，请用 git 或本地路径安装：
+
+> **注意（git 安装时）：** pnpm ≥ 10 默认阻止 `prepare` 构建脚本，`dsh plugin add git+...` 可能会卡在构建一步；需按 pnpm 提示的 key，在 profile 的 `pnpm-workspace.yaml` 的 `allowBuilds` 里放行该包。
 
 ```sh
-dsh plugin add @lookhc/dsh-history-json
-# 或从 git / 本地路径安装
+# 从 git 安装（需先在你的账号下创建 dsh-plugin-history-json 仓库，再执行）
 dsh plugin add git+https://github.com/lookhc/dsh-plugin-history-json.git
-dsh plugin add ./dsh_plugin_history_json
+# 或从本地路径安装
+dsh plugin add ./dsh-plugin-history-json
 ```
 
 也可手动在 `cordis.patch.yml` 中挂载：
