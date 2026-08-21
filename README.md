@@ -11,11 +11,13 @@ This package is a `dsh.bundle`, installed with `dsh plugin add`. It is **not pub
 > **Note for git installs:** pnpm ≥ 10 blocks `prepare` build scripts by default, so `dsh plugin add git+...` can stall on the build step until you allow the package's build under `allowBuilds` in the profile's `pnpm-workspace.yaml` (the exact key pnpm prints when it blocks).
 
 ```sh
-# from git (create a `dsh-plugin-history-json` repo under your account first, then)
+# from git (the repo is public; just run it)
 dsh plugin add git+https://github.com/lookhc/dsh-plugin-history-json.git
 # or from a local path
 dsh plugin add ./dsh-plugin-history-json
 ```
+
+> After install, you can toggle the plugin's `disabled` in your profile's `cordis.patch.yml` to enable/disable it **without restarting dsh** (DSH's config hot-reload watches that file). A restart is only needed once, right after the first install, to mount the plugin.
 
 Or mount it manually in `cordis.patch.yml`:
 

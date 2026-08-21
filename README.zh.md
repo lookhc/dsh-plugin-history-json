@@ -11,11 +11,13 @@
 > **注意（git 安装时）：** pnpm ≥ 10 默认阻止 `prepare` 构建脚本，`dsh plugin add git+...` 可能会卡在构建一步；需按 pnpm 提示的 key，在 profile 的 `pnpm-workspace.yaml` 的 `allowBuilds` 里放行该包。
 
 ```sh
-# 从 git 安装（需先在你的账号下创建 dsh-plugin-history-json 仓库，再执行）
+# 从 git 安装（仓库已公开，直接执行即可）
 dsh plugin add git+https://github.com/lookhc/dsh-plugin-history-json.git
 # 或从本地路径安装
 dsh plugin add ./dsh-plugin-history-json
 ```
+
+> 装好后，改 profile 的 `cordis.patch.yml` 中该条目的 `disabled`，可**无感启停插件（无需重启 dsh）**——DSH 的 config 热更新链会监听此文件。首次安装后需重启一次让插件挂载。
 
 也可手动在 `cordis.patch.yml` 中挂载：
 
